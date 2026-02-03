@@ -1,0 +1,117 @@
+---
+title: 'Contact Us | GB Boilers - Plumber in Esher, Claygate & Chessington'
+description: 'Contact GB Boilers for professional boiler servicing, installation and central heating services in Esher, Claygate, Chessington and Surrey. Gas Safe registered with nearly 20 years experience.'
+preloadImg: '/assets/images/boilers/boiler-service-hero.jpg'
+permalink: 'contact/'
+eleventyNavigation:
+    key: Contact Us
+    order: 900
+    hideOnDesktop: true
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <link rel="stylesheet" href="/assets/css/contact.css">
+{% endblock %}
+
+{% block body %}
+
+    <!-- ============================================ -->
+    <!--                    LANDING                   -->
+    <!-- ============================================ -->
+
+    <section id="int-hero">
+        <h1 id="home-h">Contact Us</h1>
+        <picture>
+            <source media="(max-width: 600px)" srcset="/assets/images/boilers/boiler-service-hero.jpg">
+            <source media="(min-width: 601px)" srcset="/assets/images/boilers/boiler-service-hero.jpg">
+            <img aria-hidden="true" decoding="async" src="/assets/images/boilers/boiler-service-hero.jpg" alt="Contact GB Boilers" loading="eager" width="2500" height="1667">
+        </picture>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                Contact Form                  -->
+    <!-- ============================================ -->
+
+    <section id="cs-contact">
+        <div class="cs-container">
+            <form id="cs-form" name="contact" method="POST" netlify>
+                <div class="cs-content">
+                    <span class="cs-topper">Contact</span>
+                    <h2 class="cs-title">Get in Touch</h2>
+                    <p class="cs-text">
+                        Contact us today for a free, no-obligation quote. Whether you need a boiler service, installation or repair, we're here to help.
+                    </p>
+                </div>
+                <label>
+                    Name
+                    <input required type="text" id="name" name="name" placeholder="Your Name">
+                </label>
+                <label>
+                    Phone
+                    <input required type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                </label>
+                <label>
+                    Email
+                    <input required type="email" id="email" name="email" placeholder="Your Email">
+                </label>                
+                <label>
+                    Postcode
+                    <input type="text" id="postcode" name="postcode" placeholder="Your Postcode">
+                </label>
+                <label>
+                    Service Required
+                    <select name="service">
+                        <option value="">Please Select</option>
+                        <option value="boiler-service">Boiler Servicing</option>
+                        <option value="boiler-installation">Boiler Installation</option>
+                        <option value="boiler-repair">Boiler Repair</option>
+                        <option value="central-heating">Central Heating</option>
+                        <option value="landlord-certificate">Landlord Gas Certificate</option>
+                        <option value="commercial">Commercial Gas Work</option>
+                        <option value="other">Other</option>
+                    </select>
+                </label>
+                <label class="cs-label-message">
+                    Message
+                    <textarea required name="message" id="message" placeholder="Please describe what you need help with..."></textarea>
+                </label>
+                <button class="cs-button-solid" type="submit">Send Message</button>
+            </form>
+            <div class="cs-right-section">
+                <span class="cs-header">Email</span>
+                <a class="cs-link" href="mailto:info@gbboilers.co.uk">info@gbboilers.co.uk</a>
+                <span class="cs-header">Phone</span>
+                <a class="cs-link" href="tel:+447XXXXXXXXX">07XXX XXX XXX</a>
+                <span class="cs-header">Service Area</span>
+                <p class="cs-link" style="text-decoration: none; cursor: default;">
+                    Esher, Claygate, Chessington<br>
+                    and surrounding Surrey areas
+                </p>
+                <span class="cs-header">Hours</span>
+                <p class="cs-link" style="text-decoration: none; cursor: default;">
+                    Monday - Friday: 8am - 6pm<br>
+                    Saturday: 9am - 1pm<br>
+                    Emergency calls accepted
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                Areas Served                  -->
+    <!-- ============================================ -->
+
+    <section style="padding: 60px 15px; background-color: #f8f9fa;">
+        <div class="cs-container" style="max-width: 1280px; margin: 0 auto; text-align: center;">
+            <span class="cs-topper">Service Areas</span>
+            <h2 class="cs-title">Areas We Cover</h2>
+            <p class="cs-text" style="margin: 0 auto 30px; max-width: 700px;">GB Boilers provides plumbing and heating services throughout Surrey, including:</p>
+            <p style="max-width: 800px; margin: 0 auto; line-height: 2; color: #404040;">
+                <strong>Esher</strong> • <strong>Claygate</strong> • <strong>Chessington</strong> • Thames Ditton • Cobham • Weybridge • Walton-on-Thames • Hersham • Oxshott • Hinchley Wood • Long Ditton • Surbiton • Tolworth • Hook • Epsom • Kingston upon Thames
+            </p>
+        </div>
+    </section>
+
+{% endblock %}
