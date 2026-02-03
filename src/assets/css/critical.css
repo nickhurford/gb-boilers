@@ -111,7 +111,7 @@
     display: block;
     height: 125rem;
     width: 187.5rem;
-    background: rgba(12, 12, 12, 0.7);
+    background: rgba(39, 51, 117, 0.85);
     -webkit-backdrop-filter: blur(5px);
     backdrop-filter: blur(5px);
     top: 70.3125rem;
@@ -148,6 +148,7 @@
 @media only screen and (min-width: 0rem) {
   #services-343 {
     padding: var(--sectionPadding);
+    background-color: var(--backgroundLight);
   }
   #services-343 .cs-container {
     width: 100%;
@@ -175,7 +176,7 @@
     margin: 0;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     flex-direction: column;
     /* 16px - 20px */
     gap: clamp(1rem, 1.6vw, 1.5rem);
@@ -190,9 +191,12 @@
     z-index: 1;
     transition: box-shadow 0.3s, transform 0.3s;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   }
   #services-343 .cs-item:hover {
-    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    box-shadow: rgba(149, 157, 165, 0.3) 0px 8px 24px;
     transform: translateY(-0.4375rem);
   }
   #services-343 .cs-item:hover .cs-picture img {
@@ -200,7 +204,7 @@
     transform: scale(1.1);
   }
   #services-343 .cs-item:hover .cs-h3 {
-    color: var(--brand-color);
+    color: var(--primary);
   }
   #services-343 .cs-item:before {
     /* border, done in pseudo so it can sit under the picture */
@@ -208,7 +212,7 @@
     width: 100%;
     height: 100%;
     border-radius: 1rem;
-    border: 1px solid var(--white);
+    border: 1px solid #e0e0e0;
     /* prevents border from affecting height and width */
     box-sizing: border-box;
     background: transparent;
@@ -221,15 +225,16 @@
   }
   #services-343 .cs-picture {
     width: 100%;
-    height: 15rem;
+    height: 12rem;
     /* 16px - 24px */
     border-radius: 1rem 1rem 0 0;
-    background-color: var(--brand-color);
+    background-color: var(--secondary);
     /* clips the img tag corners */
     overflow: hidden;
     display: block;
     position: relative;
     z-index: 10;
+    flex-shrink: 0;
   }
   #services-343 .cs-picture img {
     position: absolute;
@@ -241,7 +246,10 @@
     transition: transform 0.6s, opacity 0.3s;
   }
   #services-343 .cs-content-box {
-    padding: clamp(1rem, 2.2vw, 1.8rem);
+    padding: clamp(1.25rem, 2.5vw, 1.5rem);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
   }
   #services-343 .cs-h3 {
     /* 20px - 25px */
@@ -249,17 +257,33 @@
     line-height: 1.2em;
     font-weight: 700;
     color: var(--headerColor);
-    margin: 0 0 1rem 0;
-    /* 16px - 24px */
+    margin: 0 0 0.75rem 0;
     transition: color 0.3s;
   }
   #services-343 .cs-item-text {
     /* 14px - 16px  */
     font-size: clamp(0.875rem, 1.5vw, 1rem);
     line-height: 1.6em;
-    color: var(--white);
-    margin: 0;
-    /* 16px - 24px */
+    color: var(--bodyTextColor);
+    margin: 0 0 1rem 0;
+    flex-grow: 1;
+  }
+  #services-343 .cs-link {
+    display: inline-block;
+    padding: 0.625rem 1.25rem;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    margin-top: auto;
+    align-self: flex-start;
+  }
+  #services-343 .cs-link:hover {
+    background-color: var(--secondary);
   }
 }
 /* Tablet - 768px */
@@ -273,21 +297,28 @@
     align-items: stretch;
   }
   #services-343 .cs-item {
-    width: 48.9%;
+    width: 48.5%;
+    max-width: none;
   }
   #services-343 .cs-picture {
-    height: 20rem;
+    height: 14rem;
   }
 }
 /* Desktop - 1300px */
 @media only screen and (min-width: 81.25rem) {
   #services-343 .cs-item {
     /* we do this so it's stackable. You can add any number of reviews you want and they will stack and center in the middle. We dont use grid because if you have an odd number of reviews, they don't stay centered.  They align with their grid lines. If you want 4 reviews in a row, lower the width under 22.5vw or 23% to get the desired sizes fit 4 in a row and then stack when you add more */
-    width: clamp(32%, 23vw, 32%);
+    width: clamp(23%, 23vw, 24%);
+  }
+  #services-343 .cs-picture {
+    height: 12rem;
   }
 }
 /* Dark Mode */
 @media only screen and (min-width: 0rem) {
+  body.dark-mode #services-343 {
+    background-color: rgba(0, 0, 0, 0.2);
+  }
   body.dark-mode #services-343 .cs-topper {
     color: var(--primaryLight);
   }

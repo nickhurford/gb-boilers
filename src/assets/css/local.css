@@ -85,6 +85,7 @@
     padding: 0 1.5rem;
     color: #fff;
     background-color: var(--primary);
+    border-radius: 0.25rem;
     display: inline-block;
     position: relative;
     z-index: 1;
@@ -93,13 +94,14 @@
     content: "";
     width: 0%;
     height: 100%;
-    background: var(--secondary);
+    background: var(--primaryDark);
     opacity: 1;
     display: block;
     position: absolute;
     top: 0;
     left: 0;
     z-index: -1;
+    border-radius: 0.25rem;
     transition: width 0.3s;
   }
   #hero-1618 .cs-button-solid:hover:before {
@@ -187,8 +189,8 @@
     content: "";
     width: 100%;
     height: 100%;
-    background: #111926;
-    opacity: 0.8;
+    background: var(--secondary);
+    opacity: 0.85;
     display: block;
     position: absolute;
     top: 0;
@@ -228,14 +230,14 @@
     height: 87%;
   }
   #hero-1618 .cs-background:before {
-    background: linear-gradient(90deg, #111926 21.41%, rgba(17, 25, 38, 0.72) 34.98%, rgba(17, 25, 38, 0) 62.53%);
+    background: linear-gradient(90deg, var(--secondary) 21.41%, rgba(39, 51, 117, 0.72) 34.98%, rgba(39, 51, 117, 0) 62.53%);
     opacity: 1;
   }
 }
 /* Large Desktop Parallax Effect - 100px */
 @media only screen and (min-width: 100rem) {
   #hero-1618 .cs-background {
-    background: url("/assets/images/painters/painter.jpg");
+    background: url("/assets/images/hero-bg.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -384,15 +386,9 @@
     /* 60px - 136px */
     width: clamp(3.75rem, 10vw, 8.5rem);
   }
-  #sbs .cs-button-solid {
-    margin-top: 2rem;
-  }
 }
 /* Desktop - 1024px */
 @media only screen and (min-width: 64rem) {
-  #sbs {
-    padding: var(--sectionPadding);
-  }
   #sbs .cs-container {
     flex-flow: row;
     justify-content: space-between;
@@ -686,7 +682,7 @@
     display: block;
     font-size: 0.875rem;
     font-weight: 400;
-    color: var(--brand-color);
+    color: var(--secondary);
   }
   #reviews .cs-item-stars {
     height: 1rem;
